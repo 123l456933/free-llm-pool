@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "free-llm-pool"
+version = "0.1.0"
+description = "免费大模型额度池路由器：多家 OpenAI 兼容 provider 按优先级轮换，限流/故障自动切换。A failover router that pools free-tier LLM quotas across OpenAI-compatible providers."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+free-llm-pool = "free_llm_pool.cli:main"
+
+[tool.setuptools]
+packages = ["free_llm_pool"]
